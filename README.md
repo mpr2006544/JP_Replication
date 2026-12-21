@@ -95,6 +95,7 @@ The analysis uses two publicly available datasets:
    https://www.v-dem.net/data/the-v-dem-dataset/
 
    Dataset version: 16
+
    Download date: 16/12/2026
 
    The V-Dem dataset is not included in this GitHub repository because it exceeds GitHub's 100 MB individual file size limit.
