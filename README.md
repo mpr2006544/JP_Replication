@@ -1,77 +1,57 @@
-README — JP_Replication
-1. Files and folders
+#README — JP_Replication
+##1. Files and folders
 The replication folder contains the following materials:
-	•	JP_Replication.Rproj — RStudio project file.
-	•	JP_ANALYSIS_FINAL.r — main analysis script.
-	•	data/ — contains the input dataset:
-	◦	nr_decisions_FINAL_v2.csv
-	•	outputs/ — contains the folders for tables and figures:
-	◦	tables/ — contains the CSV table outputs.
-	◦	figures/ — contains the PDF figure outputs.
+	- JP_Replication.Rproj — RStudio project file.
+	- JP_ANALYSIS_FINAL.r — main analysis script.
+	- data/ — contains the input datasets:
+	  - nr_decisions_FINAL_v2.csv
+	  - V-Dem-CY-Full+Others-v16.csv
+	- outputs/ — contains all generated output files:
+          - The outputs/data/ folder contains:
+		- final_analysis_dataset.csv
+		- annual_analysis_dataset.csv
+	- The outputs/tables/ folder contains:
+		- Table1.csv
+		- Table2.csv
+		- TableA1.csv
+		- TableA2.csv
+		- TableA3.csv
+		- TableA4.csv
+		- TableA5.csv
+		- era_adjusted_model_stats.csv
+		- model1_logistic_regression.csv
+		- model2_logistic_regression.csv
+		- robustness_logistic_regression.csv
+		- preliminary_returns_sensitivity.csv
+		- decision_type_sensitivity.csv
+	- The outputs/figures/ folder contains:
+		- Figure1.pdf
+		- FigureA1.pdf
 
 
-outputs/ — contains all generated output files:
-
-The outputs/data/ folder contains:
-- final_analysis_dataset.csv
-- annual_analysis_dataset.csv
-
-The outputs/tables/ folder contains:
-- Table1.csv
-- Table2.csv
-- TableA1.csv
-- TableA2.csv
-- TableA3.csv
-- TableA4.csv
-- TableA5.csv
-- era_adjusted_model_stats.csv
-- model1_logistic_regression.csv
-- model2_logistic_regression.csv
-- robustness_logistic_regression.csv
-- preliminary_returns_sensitivity.csv
-- decision_type_sensitivity.csv
-
-The outputs/figures/ folder contains:
-- Figure1.pdf
-- FigureA1.pdf
-
-Note: The V-Dem dataset is not included in this repository
-because it exceeds GitHub's 100 MB individual file limit.
-
-To reproduce the analysis, download V-Dem Country-Year
-Dataset V16 from:
-
-https://www.v-dem.net/data/the-v-dem-dataset/
-
-Save the downloaded file in the data/ folder using
-the filename:
-
-V-Dem-CY-Full+Others-v16.csv
-
-
-2. Hardware
+##2. Hardware
 The analysis was run on:
-	•	Computer: MacBook Air M1, 2020
-	•	Memory (RAM): 16 GB
-	•	Operating system: macOS 13.4.1 (22F82)
+	- Computer: MacBook Air M1, 2020
+	- Memory (RAM): 16 GB
+	- Operating system: macOS 13.4.1 (22F82)
 
 
-3. Software and packages
+##3. Software and packages
 The analysis was conducted using:
-	•	R version: 4.5.1 (2025-06-13)
-	•	RStudio version: 2025.9.0.387
+	- R version: 4.5.1 (2025-06-13)
+	- RStudio version: 2025.9.0.387
 The R script uses the following packages:
-	•	here — version 1.0.2
-	•	dplyr — version 1.2.1   
-	•	sandwich — version 3.1-3 
-	•	lmtest — version 0.9-40
-	•	marginaleffects — version 1.0.0
-	•	modelsummary — version 2.6.0
+	- here — version 1.0.2
+	- dplyr — version 1.2.1   
+	- sandwich — version 3.1-3 
+	- lmtest — version 0.9-40
+	- marginaleffects — version 1.0.0
+	- modelsummary — version 2.6.0
 
 
 
 
-4. Code files and instructions
+##4. Code files and instructions
 The main analysis is conducted using JP_ANALYSIS_FINAL.r.
 To run the analysis:
 	1	Open JP_Replication.Rproj in RStudio.
@@ -80,15 +60,15 @@ To run the analysis:
 	4	The script imports the two datasets from the data/ folder, conducts the analysis, and saves all generated output files in the appropriate subfolders of outputs/ (data/, tables/, and figures/).
 
 
-5. Approximate running time
+##5. Approximate running time
 The main analysis script takes approximately 29 seconds to run on the hardware listed above.
 
 
-6. Data provenance
+##6. Data provenance
 
 The analysis uses two publicly available datasets:
 
-1. Turkish Constitutional Court Database
+- Turkish Constitutional Court Database
 
    File: nr_decisions_FINAL_v2.csv
 
@@ -97,7 +77,7 @@ The analysis uses two publicly available datasets:
    DOI and download location:
    https://doi.org/10.7910/DVN/VF9YGU
 
-2. V-Dem Country-Year Dataset V16
+- V-Dem Country-Year Dataset V16
 
    File: V-Dem-CY-Full+Others-v16.csv
 
@@ -114,5 +94,4 @@ The analysis uses two publicly available datasets:
 
    The analysis uses the Turkey (TUR) observations and the
    high-court independence indicator (v2juhcind).
-   
-   
+
