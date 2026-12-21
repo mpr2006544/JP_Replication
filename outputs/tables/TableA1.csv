@@ -1,4 +1,7 @@
 "stage","number_of_decisions"
 "Original norm-review dataset",5513
 "Concrete-review decisions",3647
-"Concrete-review decisions in the four eligible outcome categories",2861
+"Excluded: preliminary returns",329
+"Excluded: no decision needed",278
+"Excluded: unknown disposition",179
+"Final analytical sample",2861

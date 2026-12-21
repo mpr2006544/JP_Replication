@@ -69,11 +69,16 @@ prop.table(table(concrete_sample$procedural_rejection)) * 100
 range(concrete_sample$year, na.rm = TRUE)
 
 # Create and save a sample construction table
+concrete_review <- court_data[court_data$source == "concrete_review", ]
 sample_construction <- data.frame(stage = c(
-    "Original norm-review dataset",
-    "Concrete-review decisions",
-    "Concrete-review decisions in the four eligible outcome categories"),
-  number_of_decisions = c(nrow(court_data),sum(court_data$source == "concrete_review"),nrow(concrete_sample)))
+    "Original norm-review dataset", "Concrete-review decisions",
+    "Excluded: preliminary returns", "Excluded: no decision needed",
+    "Excluded: unknown disposition", "Final analytical sample"),
+  number_of_decisions = c(nrow(court_data), nrow(concrete_review),
+    sum(concrete_review$form == "preliminary_return", na.rm = TRUE),
+    sum(concrete_review$form == "no_decision_needed", na.rm = TRUE),
+    sum(concrete_review$form == "unknown", na.rm = TRUE),
+    nrow(concrete_sample)))
 print(sample_construction)
 write.csv(sample_construction, file.path(tables_dir, "TableA1.csv"), row.names = FALSE)
 
