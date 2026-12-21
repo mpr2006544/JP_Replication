@@ -433,7 +433,6 @@ msummary(
     "Model 2" = model2,
     "Robustness model" = model_robustness),
   vcov = ~ year,
-  fmt = fmt_significant(3),
   stars = c("***" = .001),
   output = file.path(tables_dir, "Table2.csv"))
 
